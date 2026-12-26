@@ -29,8 +29,8 @@
 
 ## Пройденные курсы
 
-- [Основы Git и GitHub](https://stepik.org/course/252829/info)
-- [Система контроля версий. Git/Gitlab](https://stepik.org/course/263483/promo)
+- [Основы Git и GitHub](certificates/cert2.pdf) — [страница курса](https://stepik.org/course/252829/info)
+- [Система контроля версий. Git/Gitlab](certificates/cert3.png) — [страница курса](https://stepik.org/course/263483/promo)
 ---
 
 **Добронравова Диана | ФМ-14-26**
