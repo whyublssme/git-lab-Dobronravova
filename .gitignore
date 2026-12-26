@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Редакторы и IDE
+.idea/
+.vscode/
+
+# Зависимости
+node_modules/
+
+# Исполняемые файлы
+*.exe
+
+# Временные файлы Office
+~$*
+
+# Архивы
+*.zip
+*.rar
+*.7z
+
+# Системные файлы
+Thumbs.db
+.DS_Store
+
+
