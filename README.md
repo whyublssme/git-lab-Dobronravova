@@ -16,6 +16,11 @@
 - `certificates/` — сертификаты об обучении.
 - `docs/` — файлы учебного сайта.
 
+## Ссылки
+
+- [Репозиторий на GitHub](https://github.com/whyublssme/git-lab-Dobronravova)
+- [Страница проекта на GitHub Pages](https://whyublssme.github.io/git-lab-Dobronravova/)
+
 ## Используемые инструменты
 
 - Git
